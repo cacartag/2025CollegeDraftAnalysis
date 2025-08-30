@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "4685279",
+    "uid": "s:20~l:28~a:4685279",
+    "guid": "e03727d8-8fc1-33ad-9ec4-504f46b46bc8",
+    "alternateIds": {
+      "sdr": "4685279"
+    },
+    "firstName": "Jaydon",
+    "lastName": "Blue",
+    "fullName": "Jaydon Blue",
+    "displayName": "Jaydon Blue",
+    "shortName": "J. Blue",
+    "weight": 196.0,
+    "displayWeight": "196 lbs",
+    "height": 69.0,
+    "displayHeight": "5' 9\"",
+    "age": 21,
+    "dateOfBirth": "2004-01-08T08:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685279/jaydon-blue",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4685279/jaydon-blue",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4685279/jaydon-blue",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4685279/jaydon-blue",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4685279/jaydon-blue",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4685279/jaydon-blue",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685279/jaydon-blue",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Houston",
+      "state": "TX",
+      "country": "USA"
+    },
+    "college": {
+      "id": "251",
+      "guid": "a5881f63-e491-3e48-9064-916de4a4849a",
+      "mascot": "Longhorns",
+      "name": "Texas",
+      "shortName": "Texas",
+      "abbrev": "TEX",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2018-06-05T12:08Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/251.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2018-06-05T12:08Z"
+        }
+      ]
+    },
+    "slug": "jaydon-blue",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685279.png",
+      "alt": "Jaydon Blue"
+    },
+    "jersey": "34",
+    "position": {
+      "id": "9",
+      "name": "Running Back",
+      "displayName": "Running Back",
+      "abbreviation": "RB",
+      "leaf": false,
+      "parent": {
+        "id": "70",
+        "name": "Offense",
+        "displayName": "Offense",
+        "abbreviation": "OFF",
+        "leaf": false
+      }
+    },
+    "injuries": [
+      {
+        "status": "Questionable",
+        "date": "2025-08-25T19:07Z"
+      }
+    ],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "1",
+      "name": "Active",
+      "type": "active",
+      "abbreviation": "Active"
+    }
+  },
+  {
+    "id": "4685263",
+    "uid": "s:20~l:28~a:4685263",
+    "guid": "c29b3fdb-69ff-3ffe-8d3f-f816b9589110",
+    "alternateIds": {
+      "sdr": "4685263"
+    },
+    "firstName": "Tyler",
+    "lastName": "Booker",
+    "fullName": "Tyler Booker",
+    "displayName": "Tyler Booker",
+    "shortName": "T. Booker",
+    "weight": 321.0,
+    "displayWeight": "321 lbs",
+    "height": 76.0,
+    "displayHeight": "6' 4\"",
+    "age": 21,
+    "dateOfBirth": "2004-04-12T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685263/tyler-booker",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4685263/tyler-booker",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4685263/tyler-booker",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4685263/tyler-booker",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4685263/tyler-booker",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4685263/tyler-booker",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685263/tyler-booker",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "New Haven",
+      "state": "CT",
+      "country": "USA"
+    },
+    "college": {
+      "id": "333",
+      "guid": "284484f2-b714-35bc-9162-4dc652590b02",
+      "mascot": "Crimson Tide",
+      "name": "Alabama",
+      "shortName": "Alabama",
+      "abbrev": "ALA",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2022-08-30T21:52Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/333.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2022-08-30T21:52Z"
+        }
+      ]
+    },
+    "slug": "tyler-booker",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685263.png",
+      "alt": "Tyler Booker"
+    },
+    "jersey": "52",
+    "position": {
+      "id": "73",
+      "name": "Guard",
+      "displayName": "Guard",
+      "abbreviation": "G",
+      "leaf": false
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "1",
+      "name": "Active",
+      "type": "active",
+      "abbreviation": "Active"
+    }
+  },
+  {
+    "id": "4696203",
+    "uid": "s:20~l:28~a:4696203",
+    "guid": "96356cd7-604a-3262-a755-7620b7b63a42",
+    "alternateIds": {
+      "sdr": "4696203"
+    },
+    "firstName": "Ajani",
+    "lastName": "Cornelius",
+    "fullName": "Ajani Cornelius",
+    "displayName": "Ajani Cornelius",
+    "shortName": "A. Cornelius",
+    "weight": 310.0,
+    "displayWeight": "310 lbs",
+    "height": 76.0,
+    "displayHeight": "6' 4\"",
+    "age": 23,
+    "dateOfBirth": "2002-05-21T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4696203/ajani-cornelius",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4696203/ajani-cornelius",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4696203/ajani-cornelius",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4696203/ajani-cornelius",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4696203/ajani-cornelius",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4696203/ajani-cornelius",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4696203/ajani-cornelius",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Harlem",
+      "state": "NY",
+      "country": "USA"
+    },
+    "college": {
+      "id": "2483",
+      "guid": "94cc8326-138d-3d76-8f6e-65e8744e6d92",
+      "mascot": "Ducks",
+      "name": "Oregon",
+      "shortName": "Oregon",
+      "abbrev": "ORE",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-09-07T19:32Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2483.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-09-07T19:32Z"
+        }
+      ]
+    },
+    "slug": "ajani-cornelius",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4696203.png",
+      "alt": "Ajani Cornelius"
+    },
+    "jersey": "69",
+    "position": {
+      "id": "46",
+      "name": "Offensive Tackle",
+      "displayName": "Offensive Tackle",
+      "abbreviation": "OT",
+      "leaf": false,
+      "parent": {
+        "id": "70",
+        "name": "Offense",
+        "displayName": "Offense",
+        "abbreviation": "OFF",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "1",
+      "name": "Active",
+      "type": "active",
+      "abbreviation": "Active"
+    }
+  },
+  {
+    "id": "4426513",
+    "uid": "s:20~l:28~a:4426513",
+    "guid": "4af80544-d75d-4129-6fbd-0670f666f11e",
+    "alternateIds": {
+      "sdr": "4426513"
+    },
+    "firstName": "Trikweze",
+    "lastName": "Bridges",
+    "fullName": "Trikweze Bridges",
+    "displayName": "Trikweze Bridges",
+    "shortName": "T. Bridges",
+    "weight": 200.0,
+    "displayWeight": "200 lbs",
+    "height": 74.0,
+    "displayHeight": "6' 2\"",
+    "age": 24,
+    "dateOfBirth": "2000-09-20T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4426513/trikweze-bridges",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4426513/trikweze-bridges",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4426513/trikweze-bridges",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4426513/trikweze-bridges",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4426513/trikweze-bridges",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4426513/trikweze-bridges",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4426513/trikweze-bridges",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Lanett",
+      "state": "AL",
+      "country": "USA"
+    },
+    "college": {
+      "id": "57",
+      "guid": "97faef39-d222-37b0-94fc-9944321184e4",
+      "mascot": "Gators",
+      "name": "Florida",
+      "shortName": "Florida",
+      "abbrev": "FLA",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-03-01T14:17Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/57.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-03-01T14:18Z"
+        }
+      ]
+    },
+    "slug": "trikweze-bridges",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4426513.png",
+      "alt": "Trikweze Bridges"
+    },
+    "position": {
+      "id": "29",
+      "name": "Cornerback",
+      "displayName": "Cornerback",
+      "abbreviation": "CB",
+      "leaf": true,
+      "parent": {
+        "id": "35",
+        "name": "Defensive Back",
+        "displayName": "Defensive Back",
+        "abbreviation": "DB",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      },
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/24?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "1",
+      "name": "Active",
+      "type": "active",
+      "abbreviation": "Active"
+    }
+  },
+  {
+    "id": "4683848",
+    "uid": "s:20~l:28~a:4683848",
+    "guid": "28500588-8fa9-368f-999c-d3cb4f4dbf1f",
+    "alternateIds": {
+      "sdr": "4683848"
+    },
+    "firstName": "Donovan",
+    "lastName": "Ezeiruaku",
+    "fullName": "Donovan Ezeiruaku",
+    "displayName": "Donovan Ezeiruaku",
+    "shortName": "D. Ezeiruaku",
+    "weight": 248.0,
+    "displayWeight": "248 lbs",
+    "height": 74.0,
+    "displayHeight": "6' 2\"",
+    "age": 21,
+    "dateOfBirth": "2003-09-25T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4683848/donovan-ezeiruaku",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4683848/donovan-ezeiruaku",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4683848/donovan-ezeiruaku",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4683848/donovan-ezeiruaku",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4683848/donovan-ezeiruaku",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4683848/donovan-ezeiruaku",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4683848/donovan-ezeiruaku",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Williamstown",
+      "state": "NJ",
+      "country": "USA"
+    },
+    "college": {
+      "id": "103",
+      "guid": "2e1479e2-3f29-3596-b876-0956aec99d04",
+      "mascot": "Eagles",
+      "name": "Boston College",
+      "shortName": "Boston College",
+      "abbrev": "BC",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-03-01T14:17Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/103.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-03-01T14:18Z"
+        }
+      ]
+    },
+    "slug": "donovan-ezeiruaku",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4683848.png",
+      "alt": "Donovan Ezeiruaku"
+    },
+    "jersey": "41",
+    "position": {
+      "id": "31",
+      "name": "Defensive End",
+      "displayName": "Defensive End",
+      "abbreviation": "DE",
+      "leaf": false,
+      "parent": {
+        "id": "71",
+        "name": "Defense",
+        "displayName": "Defense",
+        "abbreviation": "DEF",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "1",
+      "name": "Active",
+      "type": "active",
+      "abbreviation": "Active"
+    }
+  },
+  {
+    "id": "4685400",
+    "uid": "s:20~l:28~a:4685400",
+    "guid": "3d396463-52a7-39c0-b610-a17ce782ab67",
+    "alternateIds": {
+      "sdr": "4685400"
+    },
+    "firstName": "Shemar",
+    "lastName": "James",
+    "fullName": "Shemar James",
+    "displayName": "Shemar James",
+    "shortName": "S. James",
+    "weight": 222.0,
+    "displayWeight": "222 lbs",
+    "height": 73.0,
+    "displayHeight": "6' 1\"",
+    "age": 21,
+    "dateOfBirth": "2004-06-24T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685400/shemar-james",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4685400/shemar-james",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4685400/shemar-james",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4685400/shemar-james",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4685400/shemar-james",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4685400/shemar-james",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685400/shemar-james",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Mobile",
+      "state": "AL",
+      "country": "USA"
+    },
+    "college": {
+      "id": "57",
+      "guid": "97faef39-d222-37b0-94fc-9944321184e4",
+      "mascot": "Gators",
+      "name": "Florida",
+      "shortName": "Florida",
+      "abbrev": "FLA",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-03-01T14:17Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/57.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-03-01T14:18Z"
+        }
+      ]
+    },
+    "slug": "shemar-james",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685400.png",
+      "alt": "Shemar James"
+    },
+    "jersey": "50",
+    "position": {
+      "id": "30",
+      "name": "Linebacker",
+      "displayName": "Linebacker",
+      "abbreviation": "LB",
+      "leaf": false,
+      "parent": {
+        "id": "71",
+        "name": "Defense",
+        "displayName": "Defense",
+        "abbreviation": "DEF",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "1",
+      "name": "Active",
+      "type": "active",
+      "abbreviation": "Active"
+    }
+  },
+  {
+    "id": "4431603",
+    "uid": "s:20~l:28~a:4431603",
+    "guid": "31249b79-b5e4-34fa-b619-31213752ea68",
+    "alternateIds": {
+      "sdr": "4431603"
+    },
+    "firstName": "Jay",
+    "lastName": "Toia",
+    "fullName": "Jay Toia",
+    "displayName": "Jay Toia",
+    "shortName": "J. Toia",
+    "weight": 342.0,
+    "displayWeight": "342 lbs",
+    "height": 74.0,
+    "displayHeight": "6' 2\"",
+    "age": 22,
+    "dateOfBirth": "2003-07-16T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4431603/jay-toia",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4431603/jay-toia",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4431603/jay-toia",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4431603/jay-toia",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4431603/jay-toia",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4431603/jay-toia",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4431603/jay-toia",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Inglewood",
+      "state": "CA",
+      "country": "USA"
+    },
+    "college": {
+      "id": "26",
+      "guid": "5da8e04c-d85c-376d-b336-9342e0bfdd7c",
+      "mascot": "Bruins",
+      "name": "UCLA",
+      "shortName": "UCLA",
+      "abbrev": "UCLA",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-02-17T21:15Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/26.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-02-17T21:14Z"
+        }
+      ]
+    },
+    "slug": "jay-toia",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431603.png",
+      "alt": "Jay Toia"
+    },
+    "jersey": "93",
+    "position": {
+      "id": "32",
+      "name": "Defensive Tackle",
+      "displayName": "Defensive Tackle",
+      "abbreviation": "DT",
+      "leaf": false,
+      "parent": {
+        "id": "71",
+        "name": "Defense",
+        "displayName": "Defense",
+        "abbreviation": "DEF",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "1",
+      "name": "Active",
+      "type": "active",
+      "abbreviation": "Active"
+    }
+  },
+  {
+    "id": "4431562",
+    "uid": "s:20~l:28~a:4431562",
+    "guid": "695ff537-e84e-3fff-8706-affe370e5939",
+    "alternateIds": {
+      "sdr": "4431562"
+    },
+    "firstName": "Phil",
+    "lastName": "Mafah",
+    "fullName": "Phil Mafah",
+    "displayName": "Phil Mafah",
+    "shortName": "P. Mafah",
+    "weight": 234.0,
+    "displayWeight": "234 lbs",
+    "height": 72.0,
+    "displayHeight": "6' 0\"",
+    "age": 22,
+    "dateOfBirth": "2002-10-24T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4431562/phil-mafah",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4431562/phil-mafah",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4431562/phil-mafah",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4431562/phil-mafah",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4431562/phil-mafah",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4431562/phil-mafah",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4431562/phil-mafah",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Loganville",
+      "state": "GA",
+      "country": "USA"
+    },
+    "college": {
+      "id": "228",
+      "guid": "babdc0ea-f349-3077-9d84-b02f8cdc09e5",
+      "mascot": "Tigers",
+      "name": "Clemson",
+      "shortName": "Clemson",
+      "abbrev": "CLEM",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2018-06-05T12:08Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/228.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2018-06-05T12:08Z"
+        }
+      ]
+    },
+    "slug": "phil-mafah",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4431562.png",
+      "alt": "Phil Mafah"
+    },
+    "jersey": "37",
+    "position": {
+      "id": "9",
+      "name": "Running Back",
+      "displayName": "Running Back",
+      "abbreviation": "RB",
+      "leaf": false,
+      "parent": {
+        "id": "70",
+        "name": "Offense",
+        "displayName": "Offense",
+        "abbreviation": "OFF",
+        "leaf": false
+      }
+    },
+    "injuries": [
+      {
+        "status": "Injured Reserve",
+        "date": "2025-08-27T23:43Z"
+      }
+    ],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "13",
+      "name": "Day-To-Day",
+      "type": "day-to-day",
+      "abbreviation": "Day-To-Day"
+    }
+  },
+  {
+    "id": "5095865",
+    "uid": "s:20~l:28~a:5095865",
+    "guid": "ae5d817c-bd58-39ec-a582-6f3e31d0e534",
+    "alternateIds": {
+      "sdr": "5095865"
+    },
+    "firstName": "Shavon",
+    "lastName": "Revel Jr.",
+    "fullName": "Shavon Revel Jr.",
+    "displayName": "Shavon Revel Jr.",
+    "shortName": "S. Revel Jr.",
+    "weight": 194.0,
+    "displayWeight": "194 lbs",
+    "height": 73.0,
+    "displayHeight": "6' 1\"",
+    "age": 24,
+    "dateOfBirth": "2001-04-08T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/5095865/shavon-revel-jr",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/5095865/shavon-revel-jr",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/5095865/shavon-revel-jr",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/5095865/shavon-revel-jr",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/5095865/shavon-revel-jr",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/5095865/shavon-revel-jr",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/5095865/shavon-revel-jr",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Winston-Salem",
+      "state": "NC",
+      "country": "USA"
+    },
+    "college": {
+      "id": "151",
+      "guid": "2154b171-8010-3477-9f26-e0564157faa7",
+      "mascot": "Pirates",
+      "name": "East Carolina",
+      "shortName": "East Carolina",
+      "abbrev": "ECU",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2022-08-31T21:06Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/151.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2022-08-31T21:07Z"
+        }
+      ]
+    },
+    "slug": "shavon-revel-jr",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/5095865.png",
+      "alt": "Shavon Revel Jr."
+    },
+    "jersey": "27",
+    "position": {
+      "id": "29",
+      "name": "Cornerback",
+      "displayName": "Cornerback",
+      "abbreviation": "CB",
+      "leaf": true,
+      "parent": {
+        "id": "35",
+        "name": "Defensive Back",
+        "displayName": "Defensive Back",
+        "abbreviation": "DB",
+        "leaf": false
+      }
+    },
+    "injuries": [
+      {
+        "status": "Out",
+        "date": "2025-08-26T22:28Z"
+      }
+    ],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "13",
+      "name": "Day-To-Day",
+      "type": "day-to-day",
+      "abbreviation": "Day-To-Day"
+    }
+  },
+  {
+    "id": "4429249",
+    "uid": "s:20~l:28~a:4429249",
+    "guid": "b3f732eb-2d86-3e36-af24-95b45cf1fcd5",
+    "alternateIds": {
+      "sdr": "4429249"
+    },
+    "firstName": "Justin",
+    "lastName": "Barron",
+    "fullName": "Justin Barron",
+    "displayName": "Justin Barron",
+    "shortName": "J. Barron",
+    "weight": 235.0,
+    "displayWeight": "235 lbs",
+    "height": 76.0,
+    "displayHeight": "6' 4\"",
+    "age": 23,
+    "dateOfBirth": "2001-10-25T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4429249/justin-barron",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4429249/justin-barron",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4429249/justin-barron",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4429249/justin-barron",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4429249/justin-barron",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4429249/justin-barron",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4429249/justin-barron",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Rocky Hill",
+      "state": "CT",
+      "country": "USA"
+    },
+    "college": {
+      "id": "183",
+      "guid": "80f8a7a2-d3f4-32a9-9bc8-52c5c29ddffb",
+      "mascot": "Orange",
+      "name": "Syracuse",
+      "shortName": "Syracuse",
+      "abbrev": "SYR",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2022-09-02T00:03Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/183.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2022-09-02T00:03Z"
+        }
+      ]
+    },
+    "slug": "justin-barron",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429249.png",
+      "alt": "Justin Barron"
+    },
+    "jersey": "55",
+    "position": {
+      "id": "30",
+      "name": "Linebacker",
+      "displayName": "Linebacker",
+      "abbreviation": "LB",
+      "leaf": false,
+      "parent": {
+        "id": "71",
+        "name": "Defense",
+        "displayName": "Defense",
+        "abbreviation": "DEF",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "29",
+      "name": "Practice Squad",
+      "type": "practice-squad",
+      "abbreviation": "Practice Squad"
+    }
+  },
+  {
+    "id": "4685841",
+    "uid": "s:20~l:28~a:4685841",
+    "guid": "6f29b5e8-cc5a-387c-a34e-8880e32ca780",
+    "alternateIds": {
+      "sdr": "4685841"
+    },
+    "firstName": "Zion",
+    "lastName": "Childress",
+    "fullName": "Zion Childress",
+    "displayName": "Zion Childress",
+    "shortName": "Z. Childress",
+    "weight": 203.0,
+    "displayWeight": "203 lbs",
+    "height": 71.0,
+    "displayHeight": "5' 11\"",
+    "age": 23,
+    "dateOfBirth": "2002-01-21T08:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685841/zion-childress",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4685841/zion-childress",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4685841/zion-childress",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4685841/zion-childress",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4685841/zion-childress",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4685841/zion-childress",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685841/zion-childress",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Houston",
+      "state": "TX",
+      "country": "USA"
+    },
+    "college": {
+      "id": "96",
+      "guid": "c343d2aa-1f76-3d14-8a74-4a12bb54f2ba",
+      "mascot": "Wildcats",
+      "name": "Kentucky",
+      "shortName": "Kentucky",
+      "abbrev": "UK",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-09-07T19:32Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/96.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-09-07T19:32Z"
+        }
+      ]
+    },
+    "slug": "zion-childress",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4685841.png",
+      "alt": "Zion Childress"
+    },
+    "jersey": "48",
+    "position": {
+      "id": "29",
+      "name": "Cornerback",
+      "displayName": "Cornerback",
+      "abbreviation": "CB",
+      "leaf": true,
+      "parent": {
+        "id": "35",
+        "name": "Defensive Back",
+        "displayName": "Defensive Back",
+        "abbreviation": "DB",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "29",
+      "name": "Practice Squad",
+      "type": "practice-squad",
+      "abbreviation": "Practice Squad"
+    }
+  },
+  {
+    "id": "4595352",
+    "uid": "s:20~l:28~a:4595352",
+    "guid": "040afa08-68cf-30f2-a623-49222a65e2a7",
+    "alternateIds": {
+      "sdr": "4595352"
+    },
+    "firstName": "Alijah",
+    "lastName": "Clark",
+    "fullName": "Alijah Clark",
+    "displayName": "Alijah Clark",
+    "shortName": "A. Clark",
+    "weight": 187.0,
+    "displayWeight": "187 lbs",
+    "height": 73.0,
+    "displayHeight": "6' 1\"",
+    "age": 22,
+    "dateOfBirth": "2003-07-11T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4595352/alijah-clark",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4595352/alijah-clark",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4595352/alijah-clark",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4595352/alijah-clark",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4595352/alijah-clark",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4595352/alijah-clark",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4595352/alijah-clark",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Camden",
+      "state": "NJ",
+      "country": "USA"
+    },
+    "college": {
+      "id": "183",
+      "guid": "80f8a7a2-d3f4-32a9-9bc8-52c5c29ddffb",
+      "mascot": "Orange",
+      "name": "Syracuse",
+      "shortName": "Syracuse",
+      "abbrev": "SYR",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2022-09-02T00:03Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/183.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2022-09-02T00:03Z"
+        }
+      ]
+    },
+    "slug": "alijah-clark",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4595352.png",
+      "alt": "Alijah Clark"
+    },
+    "jersey": "38",
+    "position": {
+      "id": "36",
+      "name": "Safety",
+      "displayName": "Safety",
+      "abbreviation": "S",
+      "leaf": false,
+      "parent": {
+        "id": "35",
+        "name": "Defensive Back",
+        "displayName": "Defensive Back",
+        "abbreviation": "DB",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "29",
+      "name": "Practice Squad",
+      "type": "practice-squad",
+      "abbreviation": "Practice Squad"
+    }
+  },
+  {
+    "id": "4605858",
+    "uid": "s:20~l:28~a:4605858",
+    "guid": "0c929e9f-be96-3ef5-acbf-cfee8bfc2db9",
+    "alternateIds": {
+      "sdr": "4605858"
+    },
+    "firstName": "Rivaldo",
+    "lastName": "Fairweather",
+    "fullName": "Rivaldo Fairweather",
+    "displayName": "Rivaldo Fairweather",
+    "shortName": "R. Fairweather",
+    "weight": 249.0,
+    "displayWeight": "249 lbs",
+    "height": 75.0,
+    "displayHeight": "6' 3\"",
+    "age": 23,
+    "dateOfBirth": "2002-07-19T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4605858/rivaldo-fairweather",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4605858/rivaldo-fairweather",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4605858/rivaldo-fairweather",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4605858/rivaldo-fairweather",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4605858/rivaldo-fairweather",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4605858/rivaldo-fairweather",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4605858/rivaldo-fairweather",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Lauderhill",
+      "state": "FL",
+      "country": "USA"
+    },
+    "college": {
+      "id": "2",
+      "guid": "59618d4c-34bc-3c11-a064-c1359b963d27",
+      "mascot": "Tigers",
+      "name": "Auburn",
+      "shortName": "Auburn",
+      "abbrev": "AUB",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-03-17T13:35Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-03-17T13:36Z"
+        }
+      ]
+    },
+    "slug": "rivaldo-fairweather",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4605858.png",
+      "alt": "Rivaldo Fairweather"
+    },
+    "jersey": "45",
+    "position": {
+      "id": "7",
+      "name": "Tight End",
+      "displayName": "Tight End",
+      "abbreviation": "TE",
+      "leaf": true,
+      "parent": {
+        "id": "70",
+        "name": "Offense",
+        "displayName": "Offense",
+        "abbreviation": "OFF",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "29",
+      "name": "Practice Squad",
+      "type": "practice-squad",
+      "abbreviation": "Practice Squad"
+    }
+  },
+  {
+    "id": "4429172",
+    "uid": "s:20~l:28~a:4429172",
+    "guid": "159011ba-929a-392b-8208-5e6e650ccbfb",
+    "alternateIds": {
+      "sdr": "4429172"
+    },
+    "firstName": "Traeshon",
+    "lastName": "Holden",
+    "fullName": "Traeshon Holden",
+    "displayName": "Traeshon Holden",
+    "shortName": "T. Holden",
+    "weight": 205.0,
+    "displayWeight": "205 lbs",
+    "height": 75.0,
+    "displayHeight": "6' 3\"",
+    "age": 23,
+    "dateOfBirth": "2001-09-12T07:00Z",
+    "links": [
+      {
+        "language": "en-US",
+        "rel": [
+          "playercard",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4429172/traeshon-holden",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "stats",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/stats/_/id/4429172/traeshon-holden",
+        "text": "Stats",
+        "shortText": "Stats",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "splits",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/splits/_/id/4429172/traeshon-holden",
+        "text": "Splits",
+        "shortText": "Splits",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "gamelog",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/gamelog/_/id/4429172/traeshon-holden",
+        "text": "Game Log",
+        "shortText": "Game Log",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "news",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/news/_/id/4429172/traeshon-holden",
+        "text": "News",
+        "shortText": "News",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "bio",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/bio/_/id/4429172/traeshon-holden",
+        "text": "Bio",
+        "shortText": "Bio",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "language": "en-US",
+        "rel": [
+          "overview",
+          "desktop",
+          "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4429172/traeshon-holden",
+        "text": "Overview",
+        "shortText": "Overview",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "birthPlace": {
+      "city": "Kissimmee",
+      "state": "FL",
+      "country": "USA"
+    },
+    "college": {
+      "id": "2483",
+      "guid": "94cc8326-138d-3d76-8f6e-65e8744e6d92",
+      "mascot": "Ducks",
+      "name": "Oregon",
+      "shortName": "Oregon",
+      "abbrev": "ORE",
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "default"
+          ],
+          "lastUpdated": "2023-09-07T19:32Z"
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2483.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+            "full",
+            "dark"
+          ],
+          "lastUpdated": "2023-09-07T19:32Z"
+        }
+      ]
+    },
+    "slug": "traeshon-holden",
+    "headshot": {
+      "href": "https://a.espncdn.com/i/headshots/nfl/players/full/4429172.png",
+      "alt": "Traeshon Holden"
+    },
+    "jersey": "7",
+    "position": {
+      "id": "1",
+      "name": "Wide Receiver",
+      "displayName": "Wide Receiver",
+      "abbreviation": "WR",
+      "leaf": true,
+      "parent": {
+        "id": "70",
+        "name": "Offense",
+        "displayName": "Offense",
+        "abbreviation": "OFF",
+        "leaf": false
+      }
+    },
+    "injuries": [],
+    "teams": [
+      {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2025/teams/6?lang=en&region=us"
+      }
+    ],
+    "contracts": [],
+    "experience": {
+      "years": 0
+    },
+    "status": {
+      "id": "29",
+      "name": "Practice Squad",
+      "type": "practice-squad",
+      "abbreviation": "Practice Squad"
+    }
+  }
+]
